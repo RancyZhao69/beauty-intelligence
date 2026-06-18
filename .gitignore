@@ -1,0 +1,36 @@
+# 依赖安装文件
+/backend/venv/
+/frontend/node_modules/
+/frontend/.next/
+
+# 环境变量
+.env
+backend/.env
+
+# 日志
+logs/
+*.log
+
+# 数据库
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Node
+.next/
+out/
+node_modules/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.pid
+
+# IDE
+.vscode/
+.idea/
